@@ -1,5 +1,13 @@
 # Change Log
 
+## 2.1.11
+
+### Bug Fixes
+
+- Status objects now extend `stdClass`, like WordPress core's own, so code that checks `instanceof stdClass` treats them as statuses again. WPGraphQL 2.27.1 and later relies on that check, and without it every published post is restricted for anonymous requests.
+
+---
+
 ## 2.1.10
 
 _First release of the [content-pilot/wp-statuses](https://github.com/content-pilot/wp-statuses) fork — upstream was archived on 2024-11-17._
